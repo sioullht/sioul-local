@@ -38,11 +38,10 @@ APPS = {
   'Word': 'Microsoft Word',
   'Excel': 'Microsoft Excel',
   'PowerPoint': 'Microsoft PowerPoint',
-  'Visual Studio Code': 'Visual Studio Code',
   'Discord': 'Discord',
   'Slack': 'Slack',
   'WhatsApp': 'WhatsApp',
-  'Steam': 'Steam',
+  'Visual Studio Code': 'Visual Studio Code',
 }
 
 
